@@ -305,9 +305,9 @@ The host performs the request on the server and MUST enforce:
 - **Permission.** The URL's host MUST be in the widget's `permissions.network`, as approved by the admin when installing. `https` only, port 443 only. Anything else is rejected.
 - **Redirects.** At most 3, each to a host that is also permitted.
 - **No private network.** After DNS resolution (and again on every redirect), refuse loopback, private, link-local and the host's own addresses. A widget cannot be used to scan the user's network or reach WidgetBoard's own API. (Local-network access is a future, separate, explicitly granted permission.)
-- **Limits.** Methods `GET` and `POST`; request body at most 64 KiB; response at most 1 MiB; 10-second timeout; a per-widget rate limit; widget-supplied headers limited to a safe list (no `Cookie`, no `Authorization`, no `Host`).
+- **Limits.** Methods `GET` and `POST`; request body at most 64 KiB; response at most 1 MiB; 10-second timeout; a per-widget rate limit; widget-supplied headers limited to a safe list: `Accept`, `Accept-Language`, `Content-Type`, `If-None-Match`, `If-Modified-Since`, `X-Api-Key`, and `Authorization` **only when its value contains a `{{secret:key}}` placeholder** (credentials come from admin-stored secrets, never from widget code). `Cookie`, `Host` and everything else are rejected. `Set-Cookie` is never passed back; only `Content-Type`, `ETag`, `Last-Modified`, `Cache-Control`, `Retry-After` and `X-RateLimit-*` response headers are.
 - **Identification.** The host sets the `User-Agent` itself (`WidgetBoard/<version> (<widget id>)`).
-- **Secrets.** `{{secret:key}}` may appear in the URL, a header value or the body. The server replaces it only if the manifest declares `key` as a `secret` setting and the admin has set it; otherwise the request fails. The secret is sent only to hosts the widget is permitted to reach (which the admin saw at install). Exact secret values are removed from response bodies and headers before they return to the widget, so an upstream that echoes its input cannot hand the secret back.
+- **Secrets.** `{{secret:key}}` may appear in the URL, a header value or the body. The server replaces it only if the manifest declares `key` as a `secret` setting and the admin has set it; otherwise the request fails. In a URL the value is percent-encoded. The secret is sent only to hosts the widget is permitted to reach (which the admin saw at install). Exact secret values are removed from response bodies and headers before they return to the widget, so an upstream that echoes its input cannot hand the secret back.
 
 ### `ctx.log`, `ctx.setInterval` and friends
 
@@ -386,6 +386,7 @@ Installs are serialised (one at a time). Every path is built by joining the data
     "alice.weather": {
       "version": "1.2.0",
       "previous": "1.1.0",
+      "previous_commit": "<40-hex sha of 1.1.0>",
       "enabled": true,
       "installed_at": "2026-01-05T12:00:00Z",
       "source": { "commit": "<40 hex>" },
@@ -398,7 +399,7 @@ Installs are serialised (one at a time). Every path is built by joining the data
 ### 11.4 Lifecycle operations
 
 - **Update:** install the new version beside the old one, then switch `version` and set `previous`. If the new version requests permissions beyond `granted`, it is not activated until the admin approves them. Delete anything older than `previous`.
-- **Rollback:** switch back to `previous`.
+- **Rollback:** switch back to `previous` (then `previous` is empty and the rolled-back version is deleted). Hosts the previous version needs beyond the current grant must be approved again.
 - **Disable / enable:** a flag in `state.json`. A disabled widget's files are not served and its cards become placeholders; its settings and secrets are kept.
 - **Remove:** delete the widget's folders, its `state.json` entry and its secrets. Cards in the layout stay as placeholders.
 - **Configuration** (non-secret) lives in the layout and survives all of the above.
@@ -415,15 +416,16 @@ Installs are serialised (one at a time). Every path is built by joining the data
 
 ---
 
-## 12. Host API surface (outline)
+## 12. Host API surface
 
-Not specified in detail yet; listed so the contract's needs are visible. Everything that changes state requires an authenticated admin session and CSRF protection.
+Implemented in `cmd/widgetboard/widgets/api.go`. Everything that changes state requires an authenticated admin session, a same-origin request, and the session's CSRF token in the `X-CSRF-Token` header. The token is returned by `GET /api/session` as `csrfToken` (only to a request that carries the session cookie). Requests with `Origin: null`, another origin, or `Sec-Fetch-Site: cross-site` are refused. Lifecycle bodies are `{ "id", "version"?, "grant": { "network": [hosts] } }`; when permissions need approval the server answers `409` with `{ "error", "needs_approval": { "network": [hosts] } }` and changes nothing.
 
 | Endpoint | Auth | Purpose |
 |---|---|---|
 | `GET /api/modules/registry` | admin (exists) | The community registry. |
-| `GET /api/widgets` | public | Manifests of built-in and installed widgets (no secrets). The dashboard needs this to render. |
-| `POST /api/widgets/install`, `…/update`, `…/rollback`, `DELETE /api/widgets/{id}` | admin | Lifecycle. |
+| `GET /api/widgets` | public | `{ api_versions, host_version, widgets: [{ id, version, status, problem?, manifest? }] }`. `manifest` is present only for widgets that can run (`status: ok`); `status` is `ok`, `disabled`, `incompatible` or `broken`. Built-in widgets are not listed yet. |
+| `GET /api/widgets/installed` | admin | Installed widgets with version, previous version, commit, granted permissions, status and which secrets are set. |
+| `POST /api/widgets/install`, `POST /api/widgets/{id}/update`, `POST /api/widgets/{id}/rollback`, `DELETE /api/widgets/{id}` | admin | Lifecycle. |
 | `PUT /api/widgets/{id}/enabled` | admin | Enable or disable. |
 | `PUT/DELETE /api/widgets/{id}/secrets/{key}`, `GET …/secrets` | admin | Set or clear secrets; the GET returns `{ key: { set: bool } }` only. |
 | `POST /api/widgets/{id}/fetch` | public, per widget | Backs `ctx.http.fetch`. Safe for anonymous dashboard viewers only because of the permission, SSRF and rate-limit rules in section 9. |
@@ -444,8 +446,8 @@ Observed in the repository at commit `0645e23`; this is the work the contract im
 2. **Introduce the registry of widget types** behind the two functions the layout engine already uses, `getMeta(type)` and `hasType(type)`, filled from manifests through the adapter in section 2. The engine itself should barely change.
 3. **Stop rewriting unknown types.** `layoutEngine.normalizeOne` replaces an unknown `type` with `"default"`. With community widgets an unknown type usually means "not installed yet" (section 10.3).
 4. **Runtime:** replace `widgetFactory.createCard` with the lifecycle in section 6 (host-driven `refresh`, `ctx`, guaranteed cleanup). Built-ins first, in-page.
-5. **Go `widgets` package:** state, file server (section 3), installer (section 11), secrets.
-6. **Security:** CSRF protection and `Origin: null` handling on admin routes before any installer endpoint exists.
+5. **Go `widgets` package:** state, file server (section 3), installer (section 11), secrets. **Done** (`cmd/widgetboard/widgets`; installer, file server, secrets and the fetch proxy are implemented and tested, including a conformance run of `tests/conformance/manifests.json`). Not yet in the package: the frame document (`_frame`) and built-in widgets, which belong with step 7.
+6. **Security:** CSRF protection and `Origin: null` handling on admin routes before any installer endpoint exists. **Done** (`cmd/widgetboard/auth`). The layout `PUT` now needs the CSRF token too, so the admin front end must send it.
 7. **Frame runtime** (section 8), then enable installed widgets.
 
 Also noted: the repository's README and `portfolio.settings` describe "secrets encrypted at rest" and an older Go-`Provider` plugin model. Neither exists in the code, and both should be updated so the documentation matches what is built.
@@ -461,6 +463,9 @@ Also noted: the repository's README and `portfolio.settings` describe "secrets e
 5. **Settings type names:** `string` is single-line, `text` is multi-line (the draft manifest used `text` for single-line).
 6. **Manifest sizes are `[cols, rows]` arrays**, converted once into the engine's `{col_span, row_span}`.
 7. **A widget's `refresh` is host-driven**, replacing widget-owned polling.
+8. **`Authorization` may be sent only from a secret.** Bearer-token APIs are common; allowing the header only with a `{{secret:key}}` placeholder keeps credentials out of widget code.
+9. **Admin password hashing is PBKDF2-HMAC-SHA256 (600 000 iterations), standard library only**, stored in `<data>/admin.json` (mode 0600). `secrets.json` (mode 0600) is **not encrypted**; the documentation must not say it is.
+10. **Anonymous viewers can use a widget's secret through the fetch proxy**, limited to the widget's permitted hosts, rate limit and the other rules in section 9. A viewer who can reach the dashboard can therefore spend a widget's API quota against its permitted hosts. Restricting `fetch` to the LAN or to signed-in sessions is a possible later setting.
 
 ---
 
