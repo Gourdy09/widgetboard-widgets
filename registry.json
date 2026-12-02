@@ -23,23 +23,23 @@
               "geocoding-api.open-meteo.com"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/air-quality",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "d385300e0c6efab284e22ccb386eb1a929d11a6d93f236fe35b46ecb85f69bda",
-              "size": 949
+              "sha256": "58cc823a747e5cb8f1e0e5f4b933440154f5a0af6b4d7a877dda827834e45a7b",
+              "size": 928
             },
             {
               "path": "widget.css",
-              "sha256": "29ec18a61ddbfefdbcf84eaa031650d87cf5d609c9d0e001752129511f8ac2ca",
-              "size": 828
+              "sha256": "91a85f545972668474d4362ab022c5a89e2c1650547c6ef3b75d023ffa4292dd",
+              "size": 821
             },
             {
               "path": "widget.js",
-              "sha256": "8317ab2cdf61857f8237a3b258b4caa0d174319dd58ee1384f38036fd3edf47a",
-              "size": 3429
+              "sha256": "57d664a0e53650edca86cbf9dfdcc921f8ee74e8f7569cd1a68e0a70f03ae99e",
+              "size": 3361
             }
           ],
           "published": "2026-12-02"
@@ -68,23 +68,23 @@
           "aliases": [
             "default"
           ],
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/basic",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "1e15c336399c4cc1c98e81b5b8d09563bf4d0d926589458465c30624d300328c",
-              "size": 850
+              "sha256": "0ca28dc37b3ecafbe3b13a7a575789be66ce9b7478f5cf874db06828040c222f",
+              "size": 805
             },
             {
               "path": "widget.css",
-              "sha256": "7420925e6da9bdb84f434b169c3260d164d65c9bd819c03159d0d1a586ef0e51",
-              "size": 115
+              "sha256": "1282a002079319c5cc2da88b8a6de035750429afa789c1d227a2190264da106f",
+              "size": 109
             },
             {
               "path": "widget.js",
-              "sha256": "10d7f0afe233f331806aec3c49b32eff7ecc226ce2dc3acf0933efbb23433915",
-              "size": 514
+              "sha256": "6b2e47c99883ac3e6c02c9536e5488025b38bda70d4cf8b5e1257941185d5748",
+              "size": 498
             }
           ],
           "published": "2026-12-02"
@@ -108,23 +108,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/calendar",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "20a0d5e968d7fcfad0a15e557015a7015ec71d5ab5c659de4f2d1961db0e6718",
-              "size": 903
+              "sha256": "ba6be658b560d8312ffc4bace6aae4fd0496590647b104dc4628b6e48af4a2a5",
+              "size": 883
             },
             {
               "path": "widget.css",
-              "sha256": "6378e026be29faec8739dea70ea6750b61fa75cd59beb1d9eb65413196592779",
-              "size": 1123
+              "sha256": "201d7c71f3d1e3aa28ee81906e1bf0add5432459610ce3c44f99c4114604b943",
+              "size": 1109
             },
             {
               "path": "widget.js",
-              "sha256": "92a4206eb9ee452e0e7f971e6681fed73ec742db53e120bb5ea301a729b15b8a",
-              "size": 2350
+              "sha256": "4e8e043f2153edf1e6b78ca9aaf629a167b075ba61b1a82074dbb97d2bb8b875",
+              "size": 2302
             }
           ],
           "published": "2026-12-02"
@@ -149,23 +149,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/clock",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "3f1e9c0e725908553fd029fcd8901e36c8dfc84d1860ab13d6d51bd3429e08e7",
-              "size": 2184
+              "sha256": "6e7dd89d6a05ba6c9d139c0e472e63ed05b889646ae4c6ba296a095b1a10ef2d",
+              "size": 2140
             },
             {
               "path": "widget.css",
-              "sha256": "c91f4c342923605e87be585bf663c36fe903cc61fc68db5fbf00d06dc00c855d",
-              "size": 1030
+              "sha256": "26afca198b416c8c64a31639cca82e7a4df238996035a6ce248f3a333d1a74c0",
+              "size": 1003
             },
             {
               "path": "widget.js",
-              "sha256": "14319d2d9c8578372c51105864f4f5090d0eda3f57501f7054947eab147a0e0f",
-              "size": 3860
+              "sha256": "295b9127dd156c2202096e1ede4bed6174b778d36f9d336867fb5dc7f69416ea",
+              "size": 3767
             }
           ],
           "published": "2026-12-02"
@@ -190,23 +190,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/countdown",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "9d5acd0df3542230fca3834604540cd465e01d4c9919709697c81064873c636d",
-              "size": 1026
+              "sha256": "e9bd5d9c376569e34912cf087c15e976374d4eb5e9ad0471324e6bc8c6993102",
+              "size": 1005
             },
             {
               "path": "widget.css",
-              "sha256": "b75e53d01242beb588c04f9cf7416e5f732050d6a6fefe1b1a2d6bdb34546640",
-              "size": 724
+              "sha256": "2f0cd0f36cb57c6f6a7de54c9e490968778cffe741b52d421e5dbd61ba504187",
+              "size": 718
             },
             {
               "path": "widget.js",
-              "sha256": "188c9bd72118b2a5e48193a650c8aa0eb6b508f4b931c2edddb74d08358cfb65",
-              "size": 2675
+              "sha256": "6db15aa69e0c3d5a6e88c5819e9b6e8930d8997c1304f242af9ef4b32129608e",
+              "size": 2608
             }
           ],
           "published": "2026-12-02"
@@ -236,23 +236,23 @@
               "api.coingecko.com"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/crypto",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "290b813cce2bd79cf4ee0ed21e9d43bc9c1c0aaace7a616fe2f2c104dab36382",
-              "size": 1873
+              "sha256": "ff3746fca600f52695891419138b4ae5a1da6933c944132c2f151c0006993e32",
+              "size": 1783
             },
             {
               "path": "widget.css",
-              "sha256": "180c6efe896e0ac9a7ec722ce5afd4ccb0413629f147a745cd562ada00e08648",
-              "size": 1098
+              "sha256": "98883cc14970315e648a982aeafbef3fdc94ddef2052b908447e341be4658b0f",
+              "size": 1089
             },
             {
               "path": "widget.js",
-              "sha256": "4c3d77c9e4f8b460b630e255a409d0b3cbb6520e6edede7652188ad46b0e58ca",
-              "size": 2921
+              "sha256": "f099f7d03f8396f8661b9e10595353242b18ba185110bc78413072eeddb76948",
+              "size": 2859
             }
           ],
           "published": "2026-12-02"
@@ -278,23 +278,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/day-progress",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "d04320c0f485410f96c46114ca1cb773893f29aa75f5a29271ae6de861acc6a2",
-              "size": 1079
+              "sha256": "097a87edc90968b642e5c0a9cff203d99dc5b0c04ab27407a8751583991fc075",
+              "size": 1056
             },
             {
               "path": "widget.css",
-              "sha256": "28e05cd11a70d30bdde24abad6b23e8a86f1a54d31c0a8148640c36c0e5a081f",
-              "size": 907
+              "sha256": "085395f526451b8fced36877e67ca9842e2ebf5fe6ad1afd06f0e1fff5d7b296",
+              "size": 899
             },
             {
               "path": "widget.js",
-              "sha256": "89c9088d920851c6bd841bf0029e45dea438df9cacff72ee253ef3e7a60318a8",
-              "size": 2148
+              "sha256": "5f1f2ae6b4ff963c463dc4d62f631003b613d0adecad553893bda09e705a0b43",
+              "size": 2091
             }
           ],
           "published": "2026-12-02"
@@ -324,23 +324,23 @@
               "earthquake.usgs.gov"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/earthquakes",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "ba1372a792d8bc162e1fbfdea8c8c398696e7a5dd3857113c470a50f64ee19dc",
-              "size": 1284
+              "sha256": "8da3c6e506a2278cf8d1bb33f6f4d4490105fa4533e0cc83e8b33b9996753500",
+              "size": 1253
             },
             {
               "path": "widget.css",
-              "sha256": "8bb910c51023a35ea2121562ac6a570a636d6ea0a6d75c6c3c9a961aa94e07db",
-              "size": 1157
+              "sha256": "359845794dd1c492a8919c852d4f274896115da90690b21dc48e415083b65202",
+              "size": 1146
             },
             {
               "path": "widget.js",
-              "sha256": "61c8386ca93c84348427554ebced02fdc6987e7680a9a01de9dbfa93fe46b01a",
-              "size": 2410
+              "sha256": "adf687d0a0f246cb72ac73ac0cdf0c395206881ece534070b0b45a816b9a0a55",
+              "size": 2363
             }
           ],
           "published": "2026-12-02"
@@ -370,23 +370,23 @@
               "api.frankfurter.dev"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/exchange-rate",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "0cb66ac53cc80e3410aa8d3c73441ef1b3abcb16a58f63f3e4abcd69e0c56f83",
-              "size": 1342
+              "sha256": "b948c0b1a88b1f855cc66d0ea7f7dce4abddb15d3c23df29cad367ad1ce99eaf",
+              "size": 1316
             },
             {
               "path": "widget.css",
-              "sha256": "821504de95c709b60c04188261574cc344604361f86732a9e67dbee35b5c3e38",
-              "size": 807
+              "sha256": "765bef4e41b6ea58032176d697360135467347f69f7b12e18f69e9a8c0d2acb7",
+              "size": 800
             },
             {
               "path": "widget.js",
-              "sha256": "cd6702931ceb2247b3aa231fdc909e55b6bafd7cd09eca3e7e0acf69aeb2017f",
-              "size": 2333
+              "sha256": "581d63e5be54ae307f85b3e6d7485ca16f44fa8b965b3c6a84188083fdbd15ca",
+              "size": 2280
             }
           ],
           "published": "2026-12-02"
@@ -417,23 +417,23 @@
               "api.github.com"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/github-repo",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "1dca8fc765491816288f0d74314d8c943df6ef956246e5fbaebc711a12d040b7",
-              "size": 922
+              "sha256": "192318951771f7e88fe19de33eef7a0c52fdc7aa4d741e8faa3baf2811b86fa3",
+              "size": 901
             },
             {
               "path": "widget.css",
-              "sha256": "e24129d97cac8ac0e066cf8c9d14dc77c33b93fb47fbaa2cfed1c4608db2b9fe",
-              "size": 738
+              "sha256": "13b01ec37f8fd09c2b6c4aa63f805c934ecb7d7ff52b4060ae3a18453071d6d8",
+              "size": 731
             },
             {
               "path": "widget.js",
-              "sha256": "29b3ee9e679206d2a67fd34bdfdf46ffedba18ad4a501ac041794f7eb94dbe58",
-              "size": 3552
+              "sha256": "0e79136f8f9d2202c5570644272e32a6c0fc1837b1ab5ce6d79f09483845fa25",
+              "size": 3485
             }
           ],
           "published": "2026-12-02"
@@ -463,23 +463,23 @@
               "hn.algolia.com"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/hackernews",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "b04f095cde7117f0d7b538c6969b3649bbc5249cc24709d3e61a63520c0efc7b",
-              "size": 929
+              "sha256": "ecf41e4dfefcc301f791ac73a294374066aa4385be6cf2f264e3c269ea432eb5",
+              "size": 907
             },
             {
               "path": "widget.css",
-              "sha256": "66d78b32ce70b6faccfb1bd7405e6196858b1fd4b3e483ac514ff36dea04f6c3",
-              "size": 873
+              "sha256": "df3e12cc58ac41b2c0304b4599fdad4a5d74b90eedf9b9231b5cb8b083b129b3",
+              "size": 866
             },
             {
               "path": "widget.js",
-              "sha256": "20e447021371f6dac806572425adb699c45ae02509cda7e136d11b1dd72a5580",
-              "size": 1775
+              "sha256": "5d50eddd6f5466396a712cc04176e7535367e5a6a7827de4c9dde78f40d80540",
+              "size": 1739
             }
           ],
           "published": "2026-12-02"
@@ -504,23 +504,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/moon-phase",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "1f4114e7d527ef7e3cf03182955034b392798ff7b14baf4a99cf0af042cca462",
-              "size": 909
+              "sha256": "78a44566f5c3dbddd1ebb6792339e55dbe52c194f7791ec278fee245744ed026",
+              "size": 889
             },
             {
               "path": "widget.css",
-              "sha256": "810414d811c226f92e91c473357e11103cf88676601008214a4c227178216c9f",
-              "size": 740
+              "sha256": "eca83f97db395ddda5fa8d9eb9d65bf076471cb7d3741b32005874f12e8bd49c",
+              "size": 732
             },
             {
               "path": "widget.js",
-              "sha256": "65130eb2ade0d89c115f2425efbc8b52963d5fac32ce0e2ec3b9f5ea07c9b2f8",
-              "size": 3148
+              "sha256": "473f2f8490793419e82454e426378d07be64e15c466923400fb9fd0317687de6",
+              "size": 3078
             }
           ],
           "published": "2026-12-02"
@@ -544,23 +544,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/quote",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "928950f6dfe87106b21774c269e389749a4c77c7276fcac0a5c74e378bf864fd",
-              "size": 1103
+              "sha256": "c13c2cb69be8f418b2cf6aa503fbea8664b80b3ced000de66649bd7563258a1b",
+              "size": 1082
             },
             {
               "path": "widget.css",
-              "sha256": "6e80979a3bb795295d449411352368f04d7683bff9be482d4b0929da12cdc525",
-              "size": 371
+              "sha256": "5beb93657eea0cd0c4facd994be658fd7a2b8c5499fbd886ff2f5f5b44da0635",
+              "size": 367
             },
             {
               "path": "widget.js",
-              "sha256": "c674831ea644bd0659bf765ebd8ebd693f840e1c2a444759371c6d978468a66d",
-              "size": 3733
+              "sha256": "e4a5cb80c38465dfe8a22540415894adc70aee43faa779163df4731548f3141c",
+              "size": 3646
             }
           ],
           "published": "2026-12-02"
@@ -585,23 +585,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/sun-times",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "04427dd20e04395505e627ace698494c0f2fb773a2a60266f5d7c669f1e2b83a",
-              "size": 1237
+              "sha256": "91fb476580c6af2a93cd145da81e954f7f728f37a57005e67c99378c6653a862",
+              "size": 1215
             },
             {
               "path": "widget.css",
-              "sha256": "52e54e41c34f19d70631cfda398892ec1d27f8d44fdf944da1a87dedaf3de319",
-              "size": 1005
+              "sha256": "fa80b341fd7fc8173c23f0d0a20f27301cb96bf0bdb5e4243193659e1366e561",
+              "size": 996
             },
             {
               "path": "widget.js",
-              "sha256": "cb981e1ec0dec5ac77d37755e880e413e7d9fdf06f8d6c6038c05f93caa9e323",
-              "size": 3470
+              "sha256": "d33061adf37fa89f76e5161c37e021319fd887a3098654b08ae9045183bf5840",
+              "size": 3402
             }
           ],
           "published": "2026-12-02"
@@ -632,38 +632,38 @@
               "query1.finance.yahoo.com"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/ticker",
           "files": [
             {
               "path": "chart.js",
-              "sha256": "dc81cbe7ade7dc72df8db6d416c5b6bae573370fb92c2cf1958ecf4e618c2e82",
-              "size": 6035
+              "sha256": "b11982f709221f7ecb513fb6d27248116772b4f3dfe4cb8f3e15a23fb223aeb4",
+              "size": 5884
             },
             {
               "path": "currency.js",
-              "sha256": "69670f77151092f844353d03a32d418dd1594219b0c5be2dc9304d5a70dcf0cd",
-              "size": 1775
+              "sha256": "4cdb1971f52d8db252371223c9288abc3f47065eec6d686027cab009ec96f186",
+              "size": 1733
             },
             {
               "path": "fit-text.js",
-              "sha256": "6f061cbe6a01d3ffb1f4dc2a8169b322a098a9106be20b8fd5d2029afdabb1d5",
-              "size": 1428
+              "sha256": "fbe23b59caa189cc99e00a828098b456ca32ce2e3214e06041977860eedef494",
+              "size": 1390
             },
             {
               "path": "manifest.json",
-              "sha256": "fe82db06a8af1da30dd863737fb6fe416833ddabc945d1c00cf984a2de4bdf24",
-              "size": 4856
+              "sha256": "528e760f72f2c7d95ceb2fc666e17e7691b149a136cfb070f080b87cf965599e",
+              "size": 4631
             },
             {
               "path": "widget.css",
-              "sha256": "71f1d73260729e91b14565fbab081a8c840dbff60da7fbb49ae85657089f4d72",
-              "size": 4531
+              "sha256": "092cb6929fe842a32f73add3bc5126d8bdce0ac36eb95345d3a64f8334cfe897",
+              "size": 4317
             },
             {
               "path": "widget.js",
-              "sha256": "e4cacd9b4a2c64a5d7f50a87545db777a24336ee163c27da776dacd99956e597",
-              "size": 5182
+              "sha256": "fae2228be35a1c13457ebd06cd8d683e4e4537e5427ce1cb2986bb09c48f5918",
+              "size": 5075
             }
           ],
           "published": "2026-12-02"
@@ -688,23 +688,23 @@
           "requires": {
             "api": 1
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/todo",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "60155f75b7e83e01197b1a404b83a1d7ac4844c07109b66e3b04281c0771479c",
-              "size": 924
+              "sha256": "39fac63ef54ebb3f82269c8808aa1c8f8c53e2dec8d3759769f3f9cb62dc6254",
+              "size": 904
             },
             {
               "path": "widget.css",
-              "sha256": "f6d6b3c2520877b5f0fd25bdeed65f54c0871393c33359170e19ebba4e488c03",
-              "size": 1079
+              "sha256": "c5acf7783ac28dc872d9c0c18b867f5f14756609c7ec9145f26b71128e4c751b",
+              "size": 1070
             },
             {
               "path": "widget.js",
-              "sha256": "11455c5570a5c37e586ba09d6cbb645d725a4d4a1e9c902027206b7c8a2ac523",
-              "size": 1819
+              "sha256": "09bf59319e50be8a9cd1ec06ce5912ce262b29c535cdcc14f51c1b12ba1d2a9b",
+              "size": 1775
             }
           ],
           "published": "2026-12-02"
@@ -735,23 +735,23 @@
               "geocoding-api.open-meteo.com"
             ]
           },
-          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "commit": "9228baac575d4b5c544889fe76d3585df8aa6999",
           "path": "widgets/gourdy09/weather",
           "files": [
             {
               "path": "manifest.json",
-              "sha256": "c915c0432976c3a27fcfa1517df63b02d8249952d7328246a0e614381c4b4c2b",
-              "size": 1161
+              "sha256": "19c42105f395c5506266366c2e2add5725f0dc20868ab3988c8b45bb1f1561ab",
+              "size": 1139
             },
             {
               "path": "widget.css",
-              "sha256": "4241e967c6f5079cfe4bdf69e5796843e5c63d0f2c416976103381e69c33570c",
-              "size": 1669
+              "sha256": "95bbab83fe18cf9c748ed475a5ccca5f0d052afec0e54ff74ae8eb92290b93d4",
+              "size": 1653
             },
             {
               "path": "widget.js",
-              "sha256": "9f417f1c57685d9c1637d496720d419c765a371e5a9c73a8b74332580f6bea72",
-              "size": 5910
+              "sha256": "541db110614dc03d9bf227f1123248d804e8e93f4d0edf3701b0afb2210ebac5",
+              "size": 5801
             }
           ],
           "published": "2026-12-02"
