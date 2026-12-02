@@ -1,0 +1,6 @@
+.cd-big { font-size: clamp(1.4rem, min(26cqw, 52cqh), 10rem); font-weight: 800; line-height: 1; text-align: center; color: var(--wb-accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cd-unit { font-size: clamp(0.7rem, min(6cqw, 11cqh), 1.6rem); text-align: center; color: var(--wb-text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cd-detail { font-size: clamp(0.65rem, min(5cqw, 9cqh), 1.2rem); text-align: center; color: var(--wb-text-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cd-detail:empty { display: none; }
+@container card (max-height: 120px) { .cd-detail { display: none; } }
+@container card (max-height: 75px) { .cd-unit { display: none; } }

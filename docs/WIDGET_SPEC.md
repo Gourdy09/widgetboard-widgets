@@ -419,7 +419,7 @@ Installs are serialised (one at a time). Every path is built by joining the data
 4. Open a pull request. CI runs the same validation. A maintainer reviews the code; the automated checks only prove the package is well-formed (they include a syntax check), **not that it is safe**, and review is the real gate.
 5. After merge, CI publishes the version (a commit-pinned entry in `registry.json`).
 
-*Not built yet:* the GitHub Action that runs validation on pull requests, and the registry generator.
+The registry generator is `tools/build-registry.mjs` (`npm run registry`). *Not built yet:* the GitHub Action that runs validation on pull requests and publishes automatically.
 
 ---
 
@@ -456,7 +456,7 @@ Observed in the repository at commit `0645e23`; this is the work the contract im
 5. **Go `widgets` package:** state, file server (section 3), installer (section 11), secrets. **Done** (`cmd/widgetboard/widgets`; installer, file server, secrets and the fetch proxy are implemented and tested, including a conformance run of `tests/conformance/manifests.json`). Not yet in the package: the frame document (`_frame`) and built-in widgets, which belong with step 7.
 6. **Security:** CSRF protection and `Origin: null` handling on admin routes before any installer endpoint exists. **Done** (`cmd/widgetboard/auth`). The layout `PUT` now needs the CSRF token too, so the admin front end must send it.
 7. **Frame runtime** (section 8), then enable installed widgets. **Done** (`runtime/frame.js`, `frame/frameRuntime.js`, and the `_frame` / `_runtime.js` routes).
-8. **Frontend:** registry, lifecycle controller, in-page and frame adapters, built-in widgets (`core.basic`, `core.ticker`), placeholders for unavailable widgets, and the admin board (Overview, Dashboard, Marketplace, Installed, Settings). **Done.** Unknown card types are no longer rewritten to `default` (step 3); the legacy types `default` and `ticker` resolve through the built-ins' aliases.
+8. **Frontend:** registry, lifecycle controller, in-page and frame adapters, the widget runtime for built-ins (WidgetBoard currently ships none: Basic Card and the Ticker are now marketplace widgets, `gourdy09.basic` and `gourdy09.ticker`), placeholders for unavailable widgets, and the admin board (Overview, Dashboard, Marketplace, Installed, Settings). **Done.** Unknown card types are no longer rewritten to `default` (step 3); the legacy types `default` and `ticker` resolve through the built-ins' aliases.
 
 Also noted: the repository's README and `portfolio.settings` describe "secrets encrypted at rest" and an older Go-`Provider` plugin model. Neither exists in the code, and both should be updated so the documentation matches what is built.
 

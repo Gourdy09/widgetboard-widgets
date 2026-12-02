@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gourdy09/widgetboard-widgets/main/schema/manifest.schema.json",
+  "schema_version": 1,
+  "id": "gourdy09.air-quality",
+  "name": "Air Quality",
+  "version": "1.0.0",
+  "description": "US Air Quality Index with PM2.5, PM10 and ozone for a city. Data from Open-Meteo, no API key.",
+  "author": "Gourdy09",
+  "license": "MIT",
+  "category": "weather",
+  "tags": ["air", "aqi", "pollution", "open-meteo"],
+  "requires": { "api": 1 },
+  "entry": "widget.js",
+  "styles": "widget.css",
+  "size": { "default": [2, 2], "min": [1, 1], "max": [12, 6] },
+  "refresh": { "default": 1800000, "min": 600000 },
+  "settings": {
+    "city": { "type": "string", "label": "City", "default": "Pittsburgh", "maxLength": 80, "required": true, "help": "A city name, e.g. Pittsburgh or Paris." }
+  },
+  "permissions": { "network": ["air-quality-api.open-meteo.com", "geocoding-api.open-meteo.com"] }
+}

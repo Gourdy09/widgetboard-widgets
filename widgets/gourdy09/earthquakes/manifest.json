@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gourdy09/widgetboard-widgets/main/schema/manifest.schema.json",
+  "schema_version": 1,
+  "id": "gourdy09.earthquakes",
+  "name": "Earthquakes",
+  "version": "1.0.0",
+  "description": "Recent earthquakes worldwide from the USGS feeds: magnitude, place and how long ago.",
+  "author": "Gourdy09",
+  "license": "MIT",
+  "category": "news",
+  "tags": ["earthquake", "usgs", "seismic"],
+  "requires": { "api": 1 },
+  "entry": "widget.js",
+  "styles": "widget.css",
+  "size": { "default": [3, 3], "min": [2, 2], "max": [12, 6] },
+  "refresh": { "default": 300000, "min": 60000 },
+  "settings": {
+    "feed": {
+      "type": "select", "label": "Feed", "default": "4.5_day",
+      "options": [
+        { "value": "4.5_day", "label": "M4.5+ past day" },
+        { "value": "4.5_week", "label": "M4.5+ past week" },
+        { "value": "2.5_day", "label": "M2.5+ past day" },
+        { "value": "significant_week", "label": "Significant, past week" },
+        { "value": "significant_month", "label": "Significant, past month" }
+      ]
+    },
+    "count": { "type": "number", "label": "Quakes to show", "default": 6, "min": 2, "max": 12, "step": 1 }
+  },
+  "permissions": { "network": ["earthquake.usgs.gov"] }
+}

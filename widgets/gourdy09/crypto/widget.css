@@ -1,0 +1,9 @@
+.cr-list { --n: 4; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; justify-content: space-around; font-size: clamp(9px, min(5.2cqw, calc(66cqh / var(--n))), 20px); }
+.cr-row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.3fr) auto; align-items: center; gap: 0.6em; }
+.cr-name { color: var(--wb-text); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cr-price { text-align: right; color: var(--wb-text); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cr-chg { min-width: 4.8em; text-align: right; font-variant-numeric: tabular-nums; padding: 0.1em 0.4em; border-radius: 0.4em; white-space: nowrap; }
+.cr-chg.is-up { color: var(--wb-positive); background: var(--wb-positive-bg); }
+.cr-chg.is-down { color: var(--wb-negative); background: var(--wb-negative-bg); }
+.cr-empty { color: var(--wb-text-muted); text-align: center; }
+@container card (max-width: 220px) { .cr-chg { display: none; } .cr-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }

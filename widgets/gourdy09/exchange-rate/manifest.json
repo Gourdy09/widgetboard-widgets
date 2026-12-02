@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gourdy09/widgetboard-widgets/main/schema/manifest.schema.json",
+  "schema_version": 1,
+  "id": "gourdy09.exchange-rate",
+  "name": "Exchange Rates",
+  "version": "1.0.0",
+  "description": "What an amount of one currency is worth in others, using the European Central Bank's daily reference rates (Frankfurter API).",
+  "author": "Gourdy09",
+  "license": "MIT",
+  "category": "finance",
+  "tags": ["currency", "forex", "exchange", "ecb"],
+  "requires": { "api": 1 },
+  "entry": "widget.js",
+  "styles": "widget.css",
+  "size": { "default": [2, 2], "min": [1, 1], "max": [12, 6] },
+  "refresh": { "default": 3600000, "min": 600000 },
+  "settings": {
+    "base": {
+      "type": "combobox", "label": "From", "default": "USD", "allowCustom": false,
+      "options": ["USD", "EUR", "GBP", "JPY", "CAD", "AUD", "CHF", "CNY", "INR", "MXN", "BRL", "KRW", "SEK", "NOK", "NZD", "SGD", "HKD", "PLN", "TRY", "ZAR"]
+    },
+    "targets": { "type": "string", "label": "To", "default": "EUR,GBP,JPY,CAD", "maxLength": 80, "required": true, "help": "Comma-separated 3-letter currency codes (up to 8)." },
+    "amount": { "type": "number", "label": "Amount", "default": 1, "min": 0.01, "max": 1000000000, "step": 0.01 }
+  },
+  "permissions": { "network": ["api.frankfurter.dev"] }
+}

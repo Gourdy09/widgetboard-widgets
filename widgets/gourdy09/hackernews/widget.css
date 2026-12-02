@@ -1,0 +1,7 @@
+.hn-list { --n: 8; list-style: none; margin: 0; padding: 0; flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: space-around; font-size: clamp(9px, min(4.4cqw, calc(52cqh / var(--n))), 18px); }
+.hn-item { display: flex; gap: 0.7em; align-items: flex-start; min-height: 0; }
+.hn-rank { flex: none; width: 1.6em; text-align: right; color: var(--wb-accent); font-weight: 700; font-variant-numeric: tabular-nums; }
+.hn-body { min-width: 0; }
+.hn-title { color: var(--wb-text); line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.hn-meta { color: var(--wb-text-faint); font-size: 0.85em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@container card (max-height: 160px) { .hn-meta { display: none; } .hn-title { -webkit-line-clamp: 1; } }

@@ -1,0 +1,7 @@
+.fx-head { color: var(--wb-text-muted); font-size: clamp(9px, min(5cqw, 8cqh), 16px); margin-bottom: 0.3em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fx-list { --n: 4; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; justify-content: space-around; font-size: clamp(10px, min(6.5cqw, calc(60cqh / var(--n))), 24px); }
+.fx-row { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8em; }
+.fx-code { color: var(--wb-text-muted); font-weight: 600; }
+.fx-value { color: var(--wb-text); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fx-empty { color: var(--wb-text-muted); text-align: center; }
+@container card (max-height: 100px) { .fx-head { display: none; } }

@@ -1,0 +1,11 @@
+.eq-list { --n: 6; flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: space-around; font-size: clamp(9px, min(4.6cqw, calc(54cqh / var(--n))), 18px); }
+.eq-row { display: flex; align-items: center; gap: 0.7em; min-height: 0; }
+.eq-mag { flex: none; min-width: 2.6em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; padding: 0.15em 0.3em; border-radius: 0.4em; background: var(--wb-surface); border: 1px solid var(--wb-border); color: var(--wb-text); }
+.eq-mag.is-moderate { background: hsl(40 90% 45% / 0.25); border-color: hsl(40 90% 50%); }
+.eq-mag.is-strong { background: hsl(20 90% 50% / 0.28); border-color: hsl(20 90% 55%); }
+.eq-mag.is-major { background: var(--wb-negative-bg); border-color: var(--wb-negative); color: var(--wb-negative); }
+.eq-body { min-width: 0; }
+.eq-place { color: var(--wb-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.eq-time { color: var(--wb-text-faint); font-size: 0.85em; }
+.eq-empty { color: var(--wb-text-muted); text-align: center; }
+@container card (max-height: 170px) { .eq-time { display: none; } }

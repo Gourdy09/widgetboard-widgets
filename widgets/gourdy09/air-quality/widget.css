@@ -1,0 +1,7 @@
+.aq-aqi { font-size: clamp(1.6rem, min(26cqw, 48cqh), 8rem); font-weight: 800; line-height: 1; text-align: center; font-variant-numeric: tabular-nums; }
+.aq-label { text-align: center; font-size: clamp(0.7rem, min(6cqw, 11cqh), 1.5rem); color: var(--wb-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.aq-parts { display: none; justify-content: space-around; margin-top: 0.5em; gap: 0.4em; }
+.aq-part { text-align: center; min-width: 0; }
+.aq-pv { font-size: clamp(0.8rem, min(7cqw, 12cqh), 1.8rem); font-weight: 600; color: var(--wb-text); }
+.aq-pn { font-size: clamp(0.55rem, min(3.6cqw, 6.5cqh), 0.95rem); color: var(--wb-text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@container card (min-height: 150px) and (min-width: 200px) { .aq-parts { display: flex; } }

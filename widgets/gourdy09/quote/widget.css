@@ -1,0 +1,4 @@
+.q-text { margin: 0; text-align: center; font-style: italic; line-height: 1.25; color: var(--wb-text); overflow-wrap: anywhere; }
+.q-by { margin-top: 0.5em; text-align: center; color: var(--wb-text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.q-by:empty { display: none; }
+@container card (max-height: 90px) { .q-by { display: none; } }

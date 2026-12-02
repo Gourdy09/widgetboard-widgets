@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gourdy09/widgetboard-widgets/main/schema/manifest.schema.json",
+  "schema_version": 1,
+  "id": "gourdy09.sun-times",
+  "name": "Sunrise & Sunset",
+  "version": "1.0.0",
+  "description": "Sunrise, sunset, solar noon and day length for any latitude and longitude. Calculated on the device.",
+  "author": "Gourdy09",
+  "license": "MIT",
+  "category": "weather",
+  "tags": ["sun", "sunrise", "sunset", "astronomy"],
+  "requires": { "api": 1 },
+  "entry": "widget.js",
+  "styles": "widget.css",
+  "size": { "default": [2, 2], "min": [1, 1], "max": [12, 6] },
+  "settings": {
+    "latitude": { "type": "number", "label": "Latitude", "default": 40.4406, "min": -90, "max": 90, "step": 0.0001, "help": "Degrees north (negative for south)." },
+    "longitude": { "type": "number", "label": "Longitude", "default": -79.9959, "min": -180, "max": 180, "step": 0.0001, "help": "Degrees east (negative for west)." },
+    "timezone": { "type": "string", "label": "Time zone", "default": "local", "maxLength": 40, "help": "\"local\" for this device, or an IANA name such as America/New_York." },
+    "hour12": { "type": "boolean", "label": "12-hour clock", "default": true }
+  }
+}

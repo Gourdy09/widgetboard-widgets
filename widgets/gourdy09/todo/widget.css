@@ -1,0 +1,9 @@
+.todo-list { list-style: none; margin: 0; padding: 0; flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 0.45em; font-size: clamp(10px, min(6.5cqw, 11cqh), 20px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 1.6em), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 1.6em), transparent); }
+.todo-item { display: flex; align-items: flex-start; gap: 0.6em; line-height: 1.25; color: var(--wb-text); }
+.todo-box { flex: none; width: 1.1em; height: 1.1em; margin-top: 0.05em; border: 2px solid var(--wb-text-muted); border-radius: 0.3em; display: inline-flex; align-items: center; justify-content: center; font-size: 0.8em; line-height: 1; }
+.todo-item.is-done { color: var(--wb-text-faint); }
+.todo-item.is-done .todo-text { text-decoration: line-through; }
+.todo-item.is-done .todo-box { background: var(--wb-accent); border-color: var(--wb-accent); color: var(--wb-bg); }
+.todo-text { min-width: 0; overflow-wrap: anywhere; }
+.todo-empty { color: var(--wb-text-muted); text-align: center; }

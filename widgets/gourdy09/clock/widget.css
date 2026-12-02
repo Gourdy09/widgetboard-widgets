@@ -1,0 +1,27 @@
+.clk-time {
+  font-size: clamp(1.1rem, min(17cqw, 60cqh), 9rem);
+  font-weight: 700;
+  line-height: 1.05;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--wb-text);
+  font-variant-numeric: tabular-nums;
+}
+.clk-date {
+  font-size: clamp(0.65rem, min(5cqw, 14cqh), 1.5rem);
+  text-align: center;
+  color: var(--wb-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.clk-analog { flex: 1 1 0; min-height: 0; width: 100%; }
+.clk-face { fill: var(--wb-surface); stroke: var(--wb-border); stroke-width: 3; }
+.clk-tick { stroke: var(--wb-text-faint); stroke-width: 1.5; }
+.clk-tick-big { stroke: var(--wb-text-muted); stroke-width: 3; }
+.clk-hand { stroke-linecap: round; }
+.clk-hour { stroke: var(--wb-text); stroke-width: 6; }
+.clk-minute { stroke: var(--wb-text); stroke-width: 4; }
+.clk-second { stroke: var(--wb-accent); stroke-width: 2; }
+.clk-pin { fill: var(--wb-accent); }
+@container card (max-height: 130px) { .clk-analog + .clk-date { display: none; } }

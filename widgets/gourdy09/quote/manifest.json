@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gourdy09/widgetboard-widgets/main/schema/manifest.schema.json",
+  "schema_version": 1,
+  "id": "gourdy09.quote",
+  "name": "Quote",
+  "version": "1.0.0",
+  "description": "A rotating quote or proverb. Use the built-in list, your own, or both.",
+  "author": "Gourdy09",
+  "license": "MIT",
+  "category": "utilities",
+  "tags": ["quote", "text", "proverb"],
+  "requires": { "api": 1 },
+  "entry": "widget.js",
+  "styles": "widget.css",
+  "size": { "default": [3, 2], "min": [1, 1], "max": [12, 6] },
+  "settings": {
+    "source": { "type": "select", "label": "Quotes from", "default": "builtin", "options": [{ "value": "builtin", "label": "Built-in list" }, { "value": "custom", "label": "My list" }, { "value": "both", "label": "Both" }] },
+    "custom": { "type": "text", "label": "My quotes", "default": "", "maxLength": 2000, "help": "One per line, as: quote | author (the author is optional)." },
+    "rotateMinutes": { "type": "number", "label": "Change every (minutes)", "default": 30, "min": 1, "max": 1440, "step": 1 }
+  }
+}

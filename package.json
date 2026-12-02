@@ -5,9 +5,12 @@
   "description": "Validation tooling for the WidgetBoard community widget registry. Not shipped to users.",
   "scripts": {
     "validate": "node tools/validate.mjs all",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "registry": "node tools/build-registry.mjs",
+    "registry:check": "node tools/build-registry.mjs --check"
   },
   "devDependencies": {
-    "ajv": "^8.17.1"
+    "ajv": "^8.17.1",
+    "jsdom": "^31.0.1"
   }
 }

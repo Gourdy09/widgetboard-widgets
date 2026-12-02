@@ -1,0 +1,9 @@
+.sun-row { display: flex; justify-content: space-around; gap: 0.5em; }
+.sun-cell { text-align: center; min-width: 0; }
+.sun-label { font-size: clamp(9px, min(4.6cqw, 8cqh), 15px); color: var(--wb-text-muted); }
+.sun-value { font-size: clamp(14px, min(10cqw, 22cqh), 44px); font-weight: 700; color: var(--wb-text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sun-bar { height: 0.5em; margin: 0.7em 0.3em 0.4em; border-radius: 999px; background: var(--wb-surface); border: 1px solid var(--wb-border); overflow: hidden; font-size: clamp(10px, min(5cqw, 8cqh), 16px); }
+.sun-fill { height: 100%; background: var(--wb-accent); border-radius: inherit; }
+.sun-length { text-align: center; font-size: clamp(9px, min(5cqw, 8cqh), 16px); color: var(--wb-text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@container card (max-height: 100px) { .sun-bar, .sun-length { display: none; } }
+@container card (max-width: 160px) { .sun-row { flex-direction: column; } }

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gourdy09/widgetboard-widgets/main/schema/manifest.schema.json",
+  "schema_version": 1,
+  "id": "gourdy09.weather",
+  "name": "Local Weather",
+  "version": "1.0.0",
+  "description": "Current conditions, a multi-day forecast and a heads-up when rain or snow is due within two hours. Data from Open-Meteo, no API key.",
+  "author": "Gourdy09",
+  "license": "MIT",
+  "category": "weather",
+  "tags": ["weather", "forecast", "open-meteo"],
+  "requires": { "api": 1 },
+  "entry": "widget.js",
+  "styles": "widget.css",
+  "size": { "default": [3, 2], "min": [1, 1], "max": [12, 6] },
+  "refresh": { "default": 600000, "min": 300000 },
+  "settings": {
+    "city": { "type": "string", "label": "City", "default": "Pittsburgh", "maxLength": 80, "required": true, "help": "A city name, e.g. Pittsburgh or Paris." },
+    "units": { "type": "select", "label": "Units", "default": "imperial", "options": [{ "value": "imperial", "label": "Fahrenheit, mph" }, { "value": "metric", "label": "Celsius, km/h" }] }
+  },
+  "permissions": { "network": ["api.open-meteo.com", "geocoding-api.open-meteo.com"] }
+}

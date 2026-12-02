@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gourdy09/widgetboard-widgets/main/schema/manifest.schema.json",
+  "schema_version": 1,
+  "id": "gourdy09.countdown",
+  "name": "Countdown",
+  "version": "1.0.0",
+  "description": "Days until (or since) an event. Switches to hours, minutes and seconds in the last day.",
+  "author": "Gourdy09",
+  "license": "MIT",
+  "category": "time",
+  "tags": ["countdown", "date", "event"],
+  "requires": { "api": 1 },
+  "entry": "widget.js",
+  "styles": "widget.css",
+  "size": { "default": [2, 2], "min": [1, 1], "max": [12, 6] },
+  "settings": {
+    "label": { "type": "string", "label": "Event name", "default": "New Year", "maxLength": 40 },
+    "date": { "type": "string", "label": "Date", "default": "2027-01-01", "maxLength": 10, "placeholder": "YYYY-MM-DD", "help": "Year-month-day, in the dashboard's local time." },
+    "time": { "type": "string", "label": "Time", "default": "00:00", "maxLength": 5, "placeholder": "HH:MM", "help": "24-hour time." }
+  }
+}
