@@ -32,14 +32,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Validate widgets
+      - name: Generate registry
+        run: npm run registry
+
+      - name: Validate widgets and registry
         run: npm run validate
 
       - name: Run tests
         run: npm test
-
-      - name: Generate registry
-        run: npm run registry
 
       - name: Commit registry changes
         run: |
