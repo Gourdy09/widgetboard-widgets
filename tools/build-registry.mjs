@@ -178,11 +178,12 @@ function main() {
   const existing = registryExists
     ? JSON.parse(readFileSync(file, "utf8"))
     : {
-        schemaVersion: 1,
+        schema_version: "1",
+        name: "WidgetBoard Widgets",
+        description: "Community widgets for WidgetBoard",
+        repo: "https://github.com/Gourdy09/widgetboard-widgets",
         widgets: [],
       };
-
-  let next;
 
   try {
     next = buildRegistry({ existing, commit, date });
