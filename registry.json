@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "name": "WidgetBoard Community Registry",
+  "description": "Community-built widgets for WidgetBoard.",
+  "repo": "Gourdy09/widgetboard-widgets",
+  "widgets": [
+    {
+      "id": "gourdy09.air-quality",
+      "name": "Air Quality",
+      "description": "US Air Quality Index with PM2.5, PM10 and ozone for a city. Data from Open-Meteo, no API key.",
+      "author": "Gourdy09",
+      "category": "weather",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "air-quality-api.open-meteo.com",
+              "geocoding-api.open-meteo.com"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/air-quality",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "d385300e0c6efab284e22ccb386eb1a929d11a6d93f236fe35b46ecb85f69bda",
+              "size": 949
+            },
+            {
+              "path": "widget.css",
+              "sha256": "29ec18a61ddbfefdbcf84eaa031650d87cf5d609c9d0e001752129511f8ac2ca",
+              "size": 828
+            },
+            {
+              "path": "widget.js",
+              "sha256": "8317ab2cdf61857f8237a3b258b4caa0d174319dd58ee1384f38036fd3edf47a",
+              "size": 3429
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "air",
+        "aqi",
+        "pollution",
+        "open-meteo"
+      ]
+    },
+    {
+      "id": "gourdy09.basic",
+      "name": "Basic Card",
+      "description": "A title and some text. Good as a starting point.",
+      "author": "Gourdy09",
+      "category": "utilities",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "aliases": [
+            "default"
+          ],
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/basic",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "1e15c336399c4cc1c98e81b5b8d09563bf4d0d926589458465c30624d300328c",
+              "size": 850
+            },
+            {
+              "path": "widget.css",
+              "sha256": "7420925e6da9bdb84f434b169c3260d164d65c9bd819c03159d0d1a586ef0e51",
+              "size": 115
+            },
+            {
+              "path": "widget.js",
+              "sha256": "10d7f0afe233f331806aec3c49b32eff7ecc226ce2dc3acf0933efbb23433915",
+              "size": 514
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "text",
+        "note"
+      ]
+    },
+    {
+      "id": "gourdy09.calendar",
+      "name": "Month Calendar",
+      "description": "The current month as a grid with today highlighted. Rolls over at midnight by itself.",
+      "author": "Gourdy09",
+      "category": "time",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/calendar",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "20a0d5e968d7fcfad0a15e557015a7015ec71d5ab5c659de4f2d1961db0e6718",
+              "size": 903
+            },
+            {
+              "path": "widget.css",
+              "sha256": "6378e026be29faec8739dea70ea6750b61fa75cd59beb1d9eb65413196592779",
+              "size": 1123
+            },
+            {
+              "path": "widget.js",
+              "sha256": "92a4206eb9ee452e0e7f971e6681fed73ec742db53e120bb5ea301a729b15b8a",
+              "size": 2350
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "calendar",
+        "month",
+        "date"
+      ]
+    },
+    {
+      "id": "gourdy09.clock",
+      "name": "Clock",
+      "description": "Digital or analog clock for any time zone, with optional date, seconds and 12-hour mode.",
+      "author": "Gourdy09",
+      "category": "time",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/clock",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "3f1e9c0e725908553fd029fcd8901e36c8dfc84d1860ab13d6d51bd3429e08e7",
+              "size": 2184
+            },
+            {
+              "path": "widget.css",
+              "sha256": "c91f4c342923605e87be585bf663c36fe903cc61fc68db5fbf00d06dc00c855d",
+              "size": 1030
+            },
+            {
+              "path": "widget.js",
+              "sha256": "14319d2d9c8578372c51105864f4f5090d0eda3f57501f7054947eab147a0e0f",
+              "size": 3860
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "clock",
+        "time",
+        "timezone"
+      ]
+    },
+    {
+      "id": "gourdy09.countdown",
+      "name": "Countdown",
+      "description": "Days until (or since) an event. Switches to hours, minutes and seconds in the last day.",
+      "author": "Gourdy09",
+      "category": "time",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/countdown",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "9d5acd0df3542230fca3834604540cd465e01d4c9919709697c81064873c636d",
+              "size": 1026
+            },
+            {
+              "path": "widget.css",
+              "sha256": "b75e53d01242beb588c04f9cf7416e5f732050d6a6fefe1b1a2d6bdb34546640",
+              "size": 724
+            },
+            {
+              "path": "widget.js",
+              "sha256": "188c9bd72118b2a5e48193a650c8aa0eb6b508f4b931c2edddb74d08358cfb65",
+              "size": 2675
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "countdown",
+        "date",
+        "event"
+      ]
+    },
+    {
+      "id": "gourdy09.crypto",
+      "name": "Crypto Prices",
+      "description": "A list of coin prices with 24-hour change, from CoinGecko's free API. Several coins in one tile.",
+      "author": "Gourdy09",
+      "category": "markets",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "api.coingecko.com"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/crypto",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "290b813cce2bd79cf4ee0ed21e9d43bc9c1c0aaace7a616fe2f2c104dab36382",
+              "size": 1873
+            },
+            {
+              "path": "widget.css",
+              "sha256": "180c6efe896e0ac9a7ec722ce5afd4ccb0413629f147a745cd562ada00e08648",
+              "size": 1098
+            },
+            {
+              "path": "widget.js",
+              "sha256": "4c3d77c9e4f8b460b630e255a409d0b3cbb6520e6edede7652188ad46b0e58ca",
+              "size": 2921
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "crypto",
+        "bitcoin",
+        "prices",
+        "coingecko"
+      ]
+    },
+    {
+      "id": "gourdy09.day-progress",
+      "name": "Time Progress",
+      "description": "How far through the day, week, month and year you are, as progress bars.",
+      "author": "Gourdy09",
+      "category": "time",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/day-progress",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "d04320c0f485410f96c46114ca1cb773893f29aa75f5a29271ae6de861acc6a2",
+              "size": 1079
+            },
+            {
+              "path": "widget.css",
+              "sha256": "28e05cd11a70d30bdde24abad6b23e8a86f1a54d31c0a8148640c36c0e5a081f",
+              "size": 907
+            },
+            {
+              "path": "widget.js",
+              "sha256": "89c9088d920851c6bd841bf0029e45dea438df9cacff72ee253ef3e7a60318a8",
+              "size": 2148
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "progress",
+        "day",
+        "year"
+      ]
+    },
+    {
+      "id": "gourdy09.earthquakes",
+      "name": "Earthquakes",
+      "description": "Recent earthquakes worldwide from the USGS feeds: magnitude, place and how long ago.",
+      "author": "Gourdy09",
+      "category": "news",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "earthquake.usgs.gov"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/earthquakes",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "ba1372a792d8bc162e1fbfdea8c8c398696e7a5dd3857113c470a50f64ee19dc",
+              "size": 1284
+            },
+            {
+              "path": "widget.css",
+              "sha256": "8bb910c51023a35ea2121562ac6a570a636d6ea0a6d75c6c3c9a961aa94e07db",
+              "size": 1157
+            },
+            {
+              "path": "widget.js",
+              "sha256": "61c8386ca93c84348427554ebced02fdc6987e7680a9a01de9dbfa93fe46b01a",
+              "size": 2410
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "earthquake",
+        "usgs",
+        "seismic"
+      ]
+    },
+    {
+      "id": "gourdy09.exchange-rate",
+      "name": "Exchange Rates",
+      "description": "What an amount of one currency is worth in others, using the European Central Bank's daily reference rates (Frankfurter API).",
+      "author": "Gourdy09",
+      "category": "finance",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "api.frankfurter.dev"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/exchange-rate",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "0cb66ac53cc80e3410aa8d3c73441ef1b3abcb16a58f63f3e4abcd69e0c56f83",
+              "size": 1342
+            },
+            {
+              "path": "widget.css",
+              "sha256": "821504de95c709b60c04188261574cc344604361f86732a9e67dbee35b5c3e38",
+              "size": 807
+            },
+            {
+              "path": "widget.js",
+              "sha256": "cd6702931ceb2247b3aa231fdc909e55b6bafd7cd09eca3e7e0acf69aeb2017f",
+              "size": 2333
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "currency",
+        "forex",
+        "exchange",
+        "ecb"
+      ]
+    },
+    {
+      "id": "gourdy09.github-repo",
+      "name": "GitHub Repository",
+      "description": "Stars, forks, open issues and the latest release of a public GitHub repository.",
+      "author": "Gourdy09",
+      "category": "productivity",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "api.github.com"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/github-repo",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "1dca8fc765491816288f0d74314d8c943df6ef956246e5fbaebc711a12d040b7",
+              "size": 922
+            },
+            {
+              "path": "widget.css",
+              "sha256": "e24129d97cac8ac0e066cf8c9d14dc77c33b93fb47fbaa2cfed1c4608db2b9fe",
+              "size": 738
+            },
+            {
+              "path": "widget.js",
+              "sha256": "29b3ee9e679206d2a67fd34bdfdf46ffedba18ad4a501ac041794f7eb94dbe58",
+              "size": 3552
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "github",
+        "repository",
+        "stars"
+      ]
+    },
+    {
+      "id": "gourdy09.hackernews",
+      "name": "Hacker News",
+      "description": "The Hacker News front page: titles, points and comment counts. Uses the Algolia HN API, no key needed.",
+      "author": "Gourdy09",
+      "category": "news",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "hn.algolia.com"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/hackernews",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "b04f095cde7117f0d7b538c6969b3649bbc5249cc24709d3e61a63520c0efc7b",
+              "size": 929
+            },
+            {
+              "path": "widget.css",
+              "sha256": "66d78b32ce70b6faccfb1bd7405e6196858b1fd4b3e483ac514ff36dea04f6c3",
+              "size": 873
+            },
+            {
+              "path": "widget.js",
+              "sha256": "20e447021371f6dac806572425adb699c45ae02509cda7e136d11b1dd72a5580",
+              "size": 1775
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "news",
+        "tech",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "gourdy09.moon-phase",
+      "name": "Moon Phase",
+      "description": "Today's moon phase, illumination and the days to the next full and new moon. Calculated on the device.",
+      "author": "Gourdy09",
+      "category": "weather",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/moon-phase",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "1f4114e7d527ef7e3cf03182955034b392798ff7b14baf4a99cf0af042cca462",
+              "size": 909
+            },
+            {
+              "path": "widget.css",
+              "sha256": "810414d811c226f92e91c473357e11103cf88676601008214a4c227178216c9f",
+              "size": 740
+            },
+            {
+              "path": "widget.js",
+              "sha256": "65130eb2ade0d89c115f2425efbc8b52963d5fac32ce0e2ec3b9f5ea07c9b2f8",
+              "size": 3148
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "moon",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "gourdy09.quote",
+      "name": "Quote",
+      "description": "A rotating quote or proverb. Use the built-in list, your own, or both.",
+      "author": "Gourdy09",
+      "category": "utilities",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/quote",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "928950f6dfe87106b21774c269e389749a4c77c7276fcac0a5c74e378bf864fd",
+              "size": 1103
+            },
+            {
+              "path": "widget.css",
+              "sha256": "6e80979a3bb795295d449411352368f04d7683bff9be482d4b0929da12cdc525",
+              "size": 371
+            },
+            {
+              "path": "widget.js",
+              "sha256": "c674831ea644bd0659bf765ebd8ebd693f840e1c2a444759371c6d978468a66d",
+              "size": 3733
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "quote",
+        "text",
+        "proverb"
+      ]
+    },
+    {
+      "id": "gourdy09.sun-times",
+      "name": "Sunrise & Sunset",
+      "description": "Sunrise, sunset, solar noon and day length for any latitude and longitude. Calculated on the device.",
+      "author": "Gourdy09",
+      "category": "weather",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/sun-times",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "04427dd20e04395505e627ace698494c0f2fb773a2a60266f5d7c669f1e2b83a",
+              "size": 1237
+            },
+            {
+              "path": "widget.css",
+              "sha256": "52e54e41c34f19d70631cfda398892ec1d27f8d44fdf944da1a87dedaf3de319",
+              "size": 1005
+            },
+            {
+              "path": "widget.js",
+              "sha256": "cb981e1ec0dec5ac77d37755e880e413e7d9fdf06f8d6c6038c05f93caa9e323",
+              "size": 3470
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "sun",
+        "sunrise",
+        "sunset",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "gourdy09.ticker",
+      "name": "Stock / Crypto Ticker",
+      "description": "Live market prices with a configurable price chart.",
+      "author": "Gourdy09",
+      "category": "markets",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "query1.finance.yahoo.com"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/ticker",
+          "files": [
+            {
+              "path": "chart.js",
+              "sha256": "dc81cbe7ade7dc72df8db6d416c5b6bae573370fb92c2cf1958ecf4e618c2e82",
+              "size": 6035
+            },
+            {
+              "path": "currency.js",
+              "sha256": "69670f77151092f844353d03a32d418dd1594219b0c5be2dc9304d5a70dcf0cd",
+              "size": 1775
+            },
+            {
+              "path": "fit-text.js",
+              "sha256": "6f061cbe6a01d3ffb1f4dc2a8169b322a098a9106be20b8fd5d2029afdabb1d5",
+              "size": 1428
+            },
+            {
+              "path": "manifest.json",
+              "sha256": "fe82db06a8af1da30dd863737fb6fe416833ddabc945d1c00cf984a2de4bdf24",
+              "size": 4856
+            },
+            {
+              "path": "widget.css",
+              "sha256": "71f1d73260729e91b14565fbab081a8c840dbff60da7fbb49ae85657089f4d72",
+              "size": 4531
+            },
+            {
+              "path": "widget.js",
+              "sha256": "e4cacd9b4a2c64a5d7f50a87545db777a24336ee163c27da776dacd99956e597",
+              "size": 5182
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "stocks",
+        "crypto",
+        "prices"
+      ]
+    },
+    {
+      "id": "gourdy09.todo",
+      "name": "To-Do List",
+      "description": "A simple checklist you edit in the admin panel. One task per line; start a line with [x] to tick it.",
+      "author": "Gourdy09",
+      "category": "productivity",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/todo",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "60155f75b7e83e01197b1a404b83a1d7ac4844c07109b66e3b04281c0771479c",
+              "size": 924
+            },
+            {
+              "path": "widget.css",
+              "sha256": "f6d6b3c2520877b5f0fd25bdeed65f54c0871393c33359170e19ebba4e488c03",
+              "size": 1079
+            },
+            {
+              "path": "widget.js",
+              "sha256": "11455c5570a5c37e586ba09d6cbb645d725a4d4a1e9c902027206b7c8a2ac523",
+              "size": 1819
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "todo",
+        "tasks",
+        "checklist"
+      ]
+    },
+    {
+      "id": "gourdy09.weather",
+      "name": "Local Weather",
+      "description": "Current conditions, a multi-day forecast and a heads-up when rain or snow is due within two hours. Data from Open-Meteo, no API key.",
+      "author": "Gourdy09",
+      "category": "weather",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": {
+            "api": 1
+          },
+          "permissions": {
+            "network": [
+              "api.open-meteo.com",
+              "geocoding-api.open-meteo.com"
+            ]
+          },
+          "commit": "766966df11722ffe35b07f7c7f7f9e157e316732",
+          "path": "widgets/gourdy09/weather",
+          "files": [
+            {
+              "path": "manifest.json",
+              "sha256": "c915c0432976c3a27fcfa1517df63b02d8249952d7328246a0e614381c4b4c2b",
+              "size": 1161
+            },
+            {
+              "path": "widget.css",
+              "sha256": "4241e967c6f5079cfe4bdf69e5796843e5c63d0f2c416976103381e69c33570c",
+              "size": 1669
+            },
+            {
+              "path": "widget.js",
+              "sha256": "9f417f1c57685d9c1637d496720d419c765a371e5a9c73a8b74332580f6bea72",
+              "size": 5910
+            }
+          ],
+          "published": "2026-12-02"
+        }
+      ],
+      "tags": [
+        "weather",
+        "forecast",
+        "open-meteo"
+      ]
+    }
+  ]
+}

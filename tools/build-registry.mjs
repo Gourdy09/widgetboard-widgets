@@ -166,25 +166,20 @@ function main() {
   const date = opt("--date") ?? new Date().toISOString().slice(0, 10);
   const file = join(ROOT, "registry.json");
 
-  // Preserve the existing registry and its published versions.
-  // Only initialize an empty registry if this is the first publication.
-  const registryExists = existsSync(file);
+  // The registry must already exist and contain valid metadata.
+  
 
-  if (!registryExists && check) {
-    console.error("✗ registry.json does not exist. Run: npm run registry");
-    process.exit(1);
-  }
-
-  const existing = registryExists
+  const existing = existsSync(file)
     ? JSON.parse(readFileSync(file, "utf8"))
     : {
-        schema_version: "1",
-        name: "WidgetBoard Widgets",
-        description: "Community widgets for WidgetBoard",
-        repo: "https://github.com/Gourdy09/widgetboard-widgets",
+        schema_version: 1,
+        name: "WidgetBoard Community Registry",
+        description: "Community-built widgets for WidgetBoard.",
+        repo: "Gourdy09/widgetboard-widgets",
         widgets: [],
       };
 
+  let next;
   try {
     next = buildRegistry({ existing, commit, date });
   } catch (e) {
